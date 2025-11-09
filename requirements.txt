@@ -1,0 +1,3 @@
+# QueueCTL Dependencies
+# No external dependencies - using only Python standard library
+# for maximum portability and minimal setup
